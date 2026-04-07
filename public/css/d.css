@@ -1,0 +1,58 @@
+.faq-answer {
+    display: none;
+}
+
+body {
+    background: #f5f5f5;
+    color: #111;
+    transition: 0.3s;
+}
+
+.container {
+    background: white;
+    transition: 0.3s;
+}
+
+input,
+select {
+    background: #fff;
+    color: #111;
+    border: 1px solid #ccc;
+    transition: 0.3s;
+}
+
+body.dark-mode {
+    background: #121212;
+    color: white;
+}
+
+body.dark-mode .container {
+    background: #1e1e1e;
+}
+
+body.dark-mode input,
+body.dark-mode select {
+    background: #2b2b2b;
+    color: white;
+    border: 1px solid #555;
+}
+
+body.dark-mode label,
+body.dark-mode h1,
+body.dark-mode h3,
+body.dark-mode p {
+    color: white;
+}
+
+body.dark-mode a {
+    color: #00c3ff;
+}
+
+.mode-btn {
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    font-weight: bold;
+}

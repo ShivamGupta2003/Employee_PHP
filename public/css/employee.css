@@ -1,0 +1,76 @@
+body {
+    margin: 0;
+    font-family: "Inter", sans-serif;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 60px;
+}
+
+.header h1 {
+    font-size: 32px;
+}
+
+.user-area {
+    font-size: 18px;
+}
+
+.logout-link {
+    margin-left: 20px;
+    color: #0066ff;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.container {
+    padding: 0 60px 60px;
+}
+
+.card {
+    background: white;
+    border-radius: 20px;
+    padding: 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+table {
+    width: 100%;
+}
+
+th {
+    text-align: left;
+    font-weight: 600;
+    padding: 15px 10px;
+    font-size: 16px;
+}
+
+td {
+    padding: 18px 10px;
+    font-size: 15px;
+}
+
+table,
+th,
+td {
+    border: none;
+}
+
+.view-btn {
+    color: #0066ff;
+    font-weight: 600;
+    text-decoration: none;
+}
+/* csss  */
+.pagination svg {
+    width: 14px;
+    height: 14px;
+}
+
+.pagination a,
+.pagination span {
+    padding: 3px 6px !important;
+    font-size: 12px;
+}
